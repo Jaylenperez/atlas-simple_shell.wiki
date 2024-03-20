@@ -1,0 +1,2 @@
+Welcome to the atlas-simple_shell wiki!
+met today for our first project together, excited to have the energy and dedication as we planned out how we would work together and ensure that communication was intact.  today we watched some video regarding the project and came of with a game plan of getting out the gate.  we both agreed that we needed to review information about the project first before diving in and not having a roadmap first.  1st day review, 2nd day plans are to review and discuss what we have found out.  HERE WE GO!
